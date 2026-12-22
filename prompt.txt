@@ -1,0 +1,5 @@
+Scout found the bounty; standing rule to work all free make.fun bounties.
+Build a fresh original entry: one picture of a cheerful corgi in a tiny
+astronaut spacesuit floating in zero gravity beside a window overlooking
+Earth, eating instant ramen noodles with chopsticks. Program writes
+/output/entry.png (at most 1024x1024, at most 1 MiB).
